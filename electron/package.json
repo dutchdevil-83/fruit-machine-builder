@@ -47,5 +47,8 @@
             ],
             "icon": "electron/icon.png"
         }
+    },
+    "engines": {
+        "node": ">=26.15.1"
     }
 }

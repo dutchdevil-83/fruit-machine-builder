@@ -60,7 +60,7 @@ python build_zip.py --electron --play
 | State | React Context + useReducer |
 | Workers | Web Workers (RTP simulation) |
 | Desktop | Electron (optional) |
-| CI | GitHub Actions (Node 20/22 + Lighthouse + Copilot Review) |
+| CI | GitHub Actions (Node 26.15.1 + Lighthouse + Copilot Review) |
 
 ## Project Structure
 
